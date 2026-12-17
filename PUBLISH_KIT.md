@@ -3,7 +3,10 @@
 Everything needed to upload the compilation: title, description, chapters,
 creator credits with links, thumbnail list, and upload checklist.
 
-Video: 14 credited stick-animation stories, about 4:29:23, 1920x1080, 30 fps.
+Video: 14 credited stick-animation stories, 4:09:07 (4 h 9 min), 1920x1080,
+30 fps, H.264 + AAC stereo, 7.0 GB.
+Final file: `What-If-Money-Stories-Compilation-v3.mp4`
+(local path: `/home/okcasa55/stickcomp/out/What-If-Money-Stories-Compilation-v3.mp4`).
 (Thumbnails are saved on the Linux laptop, not in this repo: see section 2.)
 
 ---
@@ -67,19 +70,19 @@ Grab a blanket, dim the lights, and drift off. 🌙
 
 ⏱️ CHAPTERS
 0:00 What If You Became the Villain Humanity DESERVED? — Niko & Miko
-20:46 What If Every Hit Made You Stronger? — Kokishin
-36:16 What IF You Found a Settings Menu for Your Body — Kokishin
-50:01 What If You Went Back in Time to Finally Stand Up to Your Father — Kokishin
-1:09:09 What If You Were Born With a Billionaire's Brain? — IFNation
-1:27:19 What If You Trained Beyond Human Limits and Became a God? — Reality Glitch
-1:47:56 What If a God Pretends to Be a Human? — Reality Glitch
-2:09:39 What If You Trained with 0 Vision for 10 Years? — QExplainsStuff
-2:26:13 What If You Were Born With INFINITE IQ in a STRICT FAMILY? — WHATIFLAB
-2:37:01 What If You Could Alter Reality? — IFOLOGY
+20:52 What If Every Hit Made You Stronger? — Kokishin
+36:21 What IF You Found a Settings Menu for Your Body — Kokishin
+50:06 What If You Went Back in Time to Finally Stand Up to Your Father — Kokishin
+1:09:13 What If You Were Born With a Billionaire's Brain? — IFNation
+1:27:22 What If You Trained Beyond Human Limits and Became a God? — Reality Glitch
+1:47:59 What If a God Pretends to Be a Human? — Reality Glitch
+2:09:41 What If You Trained with 0 Vision for 10 Years? — QExplainsStuff
+2:26:15 What If You Were Born With INFINITE IQ in a STRICT FAMILY? — WHATIFLAB
+2:37:02 What If You Could Alter Reality? — IFOLOGY
 3:02:45 What If You Could Shapeshift? — IFOLOGY
-3:24:51 What If You Could Stop Time? — IFOLOGY
-3:35:01 What If You Grew Up in 100x Gravity? — Miko
-3:53:55 [Story 14 title — add] — Miko
+3:24:50 What If You Could Stop Time? — IFOLOGY
+3:35:00 What If You Grew Up in 100x Gravity? — Miko
+3:53:53 [Story 14 title — add] — Miko
 
 🎬 ALL STORIES & ORIGINAL CREATORS (go show them love!)
 • Niko — @NikoIf
@@ -137,17 +140,26 @@ and I will fix it.
 ```
 
 ### Notes on the chapter times
-The chapter times above are the sums of the 14 story lengths with **no
-crossfade overlap** (total 4:29:23). If the final render used crossfades, each
-join shortens the video by the fade length. For example, 13 joins x 0.75 s =
-about 10 s total. Check the real start of each story in the final file and
-shift the chapter times earlier by that amount if needed. YouTube only shows
-chapters if the first one starts at 0:00 and each chapter is at least 10 s.
+These times are checked against the final file (`What-If-Money-Stories-Compilation-v3.mp4`):
+- Runtime: 4:09:07.52 (14,947.52 s). Size: 7,525,411,702 bytes (7.0 GB).
+- 1920x1080, 30 fps, H.264 + AAC stereo.
+- A 7 s intro plays before story 1 (fades in from black, then fades to
+  black into story 1). Story 1 is still listed at 0:00 so YouTube shows
+  chapters; the first chapter must start at 0:00. Every later chapter is
+  7 s later than in v2.
+- The video has about 0.75 s crossfades between stories. Each chapter time
+  marks the start of the crossfade into that story; the new story is fully
+  on screen within 1 s of each time.
+- Story 14 in the final file is about 15:02 long, not 35:27 like the old
+  source list. It fades out at about 4:08:55 into a 13 s custom ending
+  screen (logos, names, handles). The old "Thanks for watching!" card was
+  replaced.
+- YouTube only shows chapters if the first one starts at 0:00 and each
+  chapter is at least 10 s.
 
 ### Things to fill before upload
 - [ ] Story 14 title (from the original download / Miko's channel)
 - [ ] Story 14 source link
-- [ ] Update chapter times from the final rendered file if crossfades shifted them
 - [ ] Add "Used with permission" ONLY if you have written permission from each creator
 
 ---
@@ -183,6 +195,8 @@ in the description. Go show them love! 🌙
 - [ ] Story 1 shows both Niko and Miko
 - [ ] All 14 source links work
 - [ ] No cut-off audio, logos readable, crossfades smooth
+- [ ] Chapter times fit the final file (4:09:08 total, last chapter at 3:53:53)
+- [ ] Intro fades cleanly into story 1, and story 14 fades cleanly into the ending screen
 - [ ] Check copyright claims in YouTube Studio after upload (Content ID)
 - [ ] Check Studio for "Limited ads" / "Reused content" after processing
 - [ ] Reply to creator comments if any ask for changes/removal
