@@ -17,3 +17,4 @@ the build rules and the first steps to run on the build laptop.
 - `HANDOFF.md` — main handoff and to-do list for the build laptop
 - `PUBLISH_KIT.md` — title, description, chapters, creator credits/links, thumbnail list, upload checklist
 - `NOTES.md` — early planning notes (title, story table, open points)
+- `thumbnails/` — local thumbnail build folder (script, font, art, final JPG). The JPG/art files stay out of git; only the script and font are tracked.

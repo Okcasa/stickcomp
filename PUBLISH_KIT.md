@@ -28,7 +28,7 @@ Alternates:
 ## 2. Thumbnail (one final, 1280x720 JPG)
 
 File on the Linux laptop:
-`/home/okcasa55/thumbnails/whatif_4hours/out/thumb_03_stick_stories_moon.jpg`
+`/home/okcasa55/stickcomp/thumbnails/out/thumb_03_stick_stories_moon.jpg`
 
 Text on it: `4 HOURS` / `OF WHAT IF` / `STICK STORIES`
 
@@ -52,8 +52,8 @@ has dark anime covers, red/yellow slanted text, vertical Shorts covers, and
 panel collages. None of that is in this thumbnail.
 
 Build script + base art (not in git):
-`/home/okcasa55/thumbnails/whatif_4hours/make_thumb_v2.py` and
-`/home/okcasa55/thumbnails/whatif_4hours/art_v2/v2_03_stickman.jpg`
+`/home/okcasa55/stickcomp/thumbnails/make_thumb_v2.py` and
+`/home/okcasa55/stickcomp/thumbnails/art_v2/v2_03_stickman.jpg`
 
 ---
 
@@ -165,7 +165,7 @@ in the description. Go show them love! 🌙
 ## 5. Upload settings
 
 - **Title:** `4 Hours of "What If" Money Stories to Fall Asleep To`
-- **Thumbnail:** one of the 10 in `/home/okcasa55/thumbnails/whatif_4hours/out/`
+- **Thumbnail:** `/home/okcasa55/stickcomp/thumbnails/out/thumb_03_stick_stories_moon.jpg`
 - **Playlist:** new playlist, e.g. `What If Sleep Stories`
 - **Audience:** Not made for kids
 - **Category:** Entertainment (or Film & Animation)
