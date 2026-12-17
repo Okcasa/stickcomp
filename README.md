@@ -15,4 +15,5 @@ Read **`HANDOFF.md`** first. It has the full state, the exact media file names,
 the build rules and the first steps to run on the build laptop.
 
 - `HANDOFF.md` — main handoff and to-do list for the build laptop
+- `PUBLISH_KIT.md` — title, description, chapters, creator credits/links, thumbnail list, upload checklist
 - `NOTES.md` — early planning notes (title, story table, open points)
