@@ -35,13 +35,15 @@ Text on it: `4 HOURS` / `OF WHAT IF` / `STICK STORIES`
 Style: new detailed sleep look, based on the latest Miko-style sleep
 references (the "3 HOURS" and "5 HOURS" screenshots):
 - Cute white round-headed character with closed sleeping eyes, small smile,
-  purple curl, yellow hoodie, sleeping in bed on the right side.
+  yellow hoodie, sleeping in bed on the right side. No hair swirl.
 - Both hands and yellow sleeves rest ON TOP of the dark blue blanket, with
   bold outlines, so the arms are clearly separate from the sheets.
 - Big detailed full moon in an arched window behind the bed, stars, warm lamp.
 - Dark navy empty wall on the left for the text.
-- Font: Fredoka bold, chunky rounded like the "3 HOURS" reference. White main
-  title, yellow middle line, cyan bottom line, with dark outline + shadow.
+- Font: Poppins ExtraBold, like the "3 HOURS" reference.
+- Text effect: white-to-lavender fill plus dark purple 3D offset shadow.
+- Layout: `4 HOURS` is big; `OF WHAT IF` and `STICK STORIES` use the same
+  font and effect but are smaller, so they still stand out.
 
 Old 10-thumbnail batch was deleted on request (only the new #3 is kept).
 Old manwha styles were NOT reused: `clipforge/manwha/build/unforgettable/`
@@ -50,7 +52,7 @@ panel collages. None of that is in this thumbnail.
 
 Build script + base art (not in git):
 `/home/okcasa55/thumbnails/whatif_4hours/make_thumb_v2.py` and
-`/home/okcasa55/thumbnails/whatif_4hours/art_v2/v2_02.jpg`
+`/home/okcasa55/thumbnails/whatif_4hours/art_v2/v2_02_noswirl.jpg`
 
 ---
 
