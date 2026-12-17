@@ -45,7 +45,8 @@ references (the "3 HOURS" and "5 HOURS" screenshots):
 - Big detailed full moon in an arched window behind the bed, stars, warm lamp.
 - Dark navy empty wall on the left for the text.
 - Font: Poppins ExtraBold, like the "3 HOURS" reference.
-- Text effect: white-to-lavender fill plus dark purple 3D offset shadow.
+- Text effect: white-to-lavender fill plus dark purple 3D offset shadow
+  (exact values and last steps to rebuild it are in `HANDOFF.md`).
 - Layout: `4 HOURS` is big; `OF WHAT IF` and `STICK STORIES` use the same
   font and effect but are smaller, so they still stand out.
 

@@ -109,6 +109,49 @@ Background rules for a good result:
 Show the JPG stills to the owner. Try a few backgrounds as examples, choose
 one, then go to Step 2.
 
+### Thumbnail and text effect (font effects) — exact spec
+
+The YouTube thumbnail (`thumbnails/make_thumb_v2.py`) uses the same background
+and text effect as the big titles in the intro and ending.
+
+Build a thumbnail on any background:
+
+```bash
+$PY thumbnails/make_thumb_v2.py thumbnails/art_v2/v2_03_stickman.jpg \
+  thumbnails/out/thumb_03_stick_stories_moon.jpg
+# default art and out path are the same as above if you pass no arguments
+```
+
+Thumbnail image rules:
+- Size 1280x720 JPG, quality 94, optimize on.
+- Background cropped to fit 1280x720.
+- Dark left shade: width 740 px, strength 105, shade colour (4, 6, 20).
+- Font: `Poppins-ExtraBold.ttf` (tracked in `thumbnails/fonts/`).
+- Each line shrinks its font size until the ink width fits `max_w`.
+- Text lines (x, y = top-left of text ink):
+
+| Line | x, y | Start size | max_w | 3D depth (dx, dy) |
+|---|---|---|---|---|
+| `4 HOURS` | 54, 142 | 160 | 652 | (8, 11) |
+| `OF WHAT IF` | 58, 292 | 104 | 548 | (5, 8) |
+| `STICK STORIES` | 60, 397 | 78 | 496 | (4, 6) |
+
+Font effect layers (same function `text_line` is imported by
+`make_screens.py` for the intro/ending big titles):
+1. **Letter fill:** vertical gradient, near-white top `(253, 252, 255)` to cool
+   lavender-grey bottom `(223, 216, 233)`. No outline.
+2. **3D offset block:** solid dark purple `(37, 11, 66)`. Make it by stacking
+   copies of the letter mask along (dx, dy) from 1 step up to the depth value;
+   keep only the part outside the letters so the white fill stays clean.
+3. **Soft shadow under the 3D block:** same block shifted (2, 3), Gaussian
+   blur radius 5, colour `(7, 4, 18)`, opacity 0.55.
+4. Draw order: soft shadow first, then 3D block, then gradient fill on top.
+
+Small text (subtitles, names, handles in the intro/ending): Poppins SemiBold
+or Medium with a simple soft shadow — shifted (2, 3), Gaussian blur radius 4,
+colour `(5, 3, 15)`, opacity 0.55; colours LAV `(222, 214, 242)` or PALE
+`(190, 176, 220)`. No 3D block on small text.
+
 ### Step 2 — Build the intro and ending after choosing
 
 ```bash
