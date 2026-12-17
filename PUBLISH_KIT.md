@@ -34,8 +34,9 @@ Text on it: `4 HOURS` / `OF WHAT IF` / `STICK STORIES`
 
 Style: new detailed sleep look, based on the latest Miko-style sleep
 references (the "3 HOURS" and "5 HOURS" screenshots):
-- Cute white round-headed character with closed sleeping eyes, small smile,
-  yellow hoodie, sleeping in bed on the right side. No hair swirl.
+- Cute white round-headed stickman character matching the 3 HOURS ref:
+  simple closed sleeping eyes, small smile, yellow hoodie, sleeping in bed on
+  the right side. No nose, no blush, no hair swirl.
 - Both hands and yellow sleeves rest ON TOP of the dark blue blanket, with
   bold outlines, so the arms are clearly separate from the sheets.
 - Big detailed full moon in an arched window behind the bed, stars, warm lamp.
@@ -52,7 +53,7 @@ panel collages. None of that is in this thumbnail.
 
 Build script + base art (not in git):
 `/home/okcasa55/thumbnails/whatif_4hours/make_thumb_v2.py` and
-`/home/okcasa55/thumbnails/whatif_4hours/art_v2/v2_02_noswirl.jpg`
+`/home/okcasa55/thumbnails/whatif_4hours/art_v2/v2_03_stickman.jpg`
 
 ---
 
