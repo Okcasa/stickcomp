@@ -1,7 +1,8 @@
 # HANDOFF — stickcomp (read this first)
 
-Status: **not built yet.** Source videos and logos exist on the owner's Linux
-laptop. No test render has been run on the build laptop yet.
+Status: **not built yet.** The build laptop already has all source videos and
+logos (sent with Gofile / LocalSend). No test render has been run on the build
+laptop yet.
 
 ## What this job is
 
@@ -33,16 +34,13 @@ One long-form YouTube compilation video:
    Credit on screen is not permission and not a guarantee against YouTube
    "reused content" / "limited ads".
 
-## Media to get on the build laptop (about 3.8 GB)
+## Media already on the build laptop (about 3.8 GB)
 
-Media is NOT in git. Move it from the Linux laptop (LocalSend or Gofile).
-Keep the exact file names: they carry the YouTube video IDs.
+Media is NOT in git. It is already downloaded on the build laptop. Find the
+folder with the videos and logos and keep the exact file names: they carry the
+YouTube video IDs. Check all 14 videos and 8 logos are there before starting.
 
 ### Videos — 14 files
-
-On the Linux laptop:
-- Stories 1–12 are in `/mnt/shared/MyFiles/Downloads/`
-- Stories 13–14 are in `/home/okcasa55/media/`
 
 | # | Story | Length | Filename | Channel | Handle | Logo file |
 |---|-------|--------|----------|---------|--------|-----------|
@@ -75,16 +73,6 @@ Linux laptop:
 `HeyRealityGlitch.jpg`, `QExplainsStuff.jpg`, `whatiflab469.jpg`,
 `IFOLOGYFILMS.jpg`
 
-### How to move the media
-
-- **LocalSend** (installed on the Linux laptop): both laptops on the same Wi-Fi.
-  On Linux: open the app from the menu or run
-  `flatpak run org.localsend.localsend_app`. The Windows laptop needs the
-  Windows LocalSend app to show up in the device list. Without the app, use
-  **Share via link** in the Linux app and download from the Windows browser.
-- **Gofile** (gofile.io) also works: zip all media into one folder and share
-  the link. Download it on the build laptop soon.
-
 Suggested folder layout on the build laptop:
 
 ```
@@ -111,7 +99,7 @@ stickcomp-media/
 ## First steps on the build laptop
 
 1. Read this file and `NOTES.md`.
-2. Put the 14 videos and 8 logos in one folder (see layout above).
+2. Find the downloaded 14 videos and 8 logos, and check they are all there.
 3. Check tools: `ffmpeg -version`, `ffmpeg -encoders | grep -E "264|qsv"`,
    `fc-list | grep -i roboto` (Linux) or check Roboto in Windows fonts.
 4. **Run a short benchmark before the full render.** Example 60 s sample:
@@ -147,7 +135,7 @@ stickcomp-media/
 
 ## Work state
 
-- [ ] Media copied to build laptop
+- [ ] All 14 videos and 8 logos found on build laptop
 - [ ] Benchmark run and recorded
 - [ ] Logo sizing/opacity checked visually on a test frame
 - [ ] Test segment rendered (video + audio + crossfade + logo)
