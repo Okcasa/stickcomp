@@ -1,0 +1,30 @@
+# Never commit media, logos or build output
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.wav
+*.mp3
+*.aac
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.svg
+*.ico
+
+out/
+output/
+render/
+parts/
+tmp/
+temp/
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
