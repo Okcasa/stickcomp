@@ -25,39 +25,32 @@ Alternates:
 
 ---
 
-## 2. Thumbnails (10 options, 1280x720 JPG)
+## 2. Thumbnail (one final, 1280x720 JPG)
 
-Folder on the Linux laptop:
-`/home/okcasa55/thumbnails/whatif_4hours/out/`
+File on the Linux laptop:
+`/home/okcasa55/thumbnails/whatif_4hours/out/thumb_03_stick_stories_moon.jpg`
 
-Preview sheet: `/home/okcasa55/thumbnails/whatif_4hours/contact_thumbs.jpg`
+Text on it: `4 HOURS` / `OF WHAT IF` / `STICK STORIES`
 
-New stick-figure sleep style (NOT the old manwha style). All show a sleepy
-white stick figure in bed at night, deep blue/purple colors, bold Roboto text,
-in a 1280x720 JPG. YouTube needs 1280x720, under 2 MB.
+Style: new detailed sleep look, based on the latest Miko-style sleep
+references (the "3 HOURS" and "5 HOURS" screenshots):
+- Cute white round-headed character with closed sleeping eyes, small smile,
+  purple curl, yellow hoodie, sleeping in bed on the right side.
+- Both hands and yellow sleeves rest ON TOP of the dark blue blanket, with
+  bold outlines, so the arms are clearly separate from the sheets.
+- Big detailed full moon in an arched window behind the bed, stars, warm lamp.
+- Dark navy empty wall on the left for the text.
+- Font: Fredoka bold, chunky rounded like the "3 HOURS" reference. White main
+  title, yellow middle line, cyan bottom line, with dark outline + shadow.
 
-| # | File | Text on thumbnail | Best for |
-|---|------|-------------------|----------|
-| 1 | `thumb_01_fall_asleep_wide.jpg` | FALL ASLEEP TO / 4 HOURS / OF "WHAT IF" | Shows the whole cozy room + bed. Clean and clear. |
-| 2 | `thumb_02_money_stories_closeup.jpg` | 4 HOURS / OF WHAT IF / MONEY STORIES | Close-up face + pillow. Mentions money. |
-| 3 | `thumb_03_stick_stories_moon.jpg` | 4 HOURS / OF WHAT IF / STICK STORIES | Big moon window + bed. Simple and bright. |
-| 4 | `thumb_04_sleep_stories_curled.jpg` | 4 HOURS OF / WHAT IF / SLEEP STORIES | Curled-up sleeper + dream icons (crown, clock, coin). |
-| 5 | `thumb_05_sleep_to_topdown.jpg` | SLEEP TO / 4 HOURS / OF WHAT IF | Top-down bed with star blanket. Different angle. |
-| 6 | `thumb_06_cat_cozy.jpg` | 4 HOURS / OF WHAT IF / TO FALL ASLEEP | Sleeper + orange cat + warm lamp. Very cozy. |
-| 7 | `thumb_07_drift_off_minimal.jpg` | 4 HOURS / OF WHAT IF | Simplest text, big sleepy face. Good at phone size. |
-| 8 | `thumb_08_cloud_bed.jpg` | DRIFT OFF TO / 4 HOURS / OF WHAT IF | Bed floating on clouds + big moon. Very "sleep" feeling. |
-| 9 | `thumb_09_string_lights.jpg` | FALL ASLEEP TO / 4 HOURS / OF WHAT IF | Warm string lights, fluffy blanket. Coziest room. |
-| 10 | `thumb_10_sleep_mask.jpg` | 4 HOURS / OF WHAT IF / MONEY STORIES | Blue sleep mask close-up. Funny + instantly "sleep". |
+Old 10-thumbnail batch was deleted on request (only the new #3 is kept).
+Old manwha styles were NOT reused: `clipforge/manwha/build/unforgettable/`
+has dark anime covers, red/yellow slanted text, vertical Shorts covers, and
+panel collages. None of that is in this thumbnail.
 
-Pick with the title: #1, #7, #8, or #10 are the strongest first choices.
-Test one, then swap after 1–2 weeks if the click rate is low.
-
-Old styles checked and NOT reused:
-- `clipforge/manwha/build/unforgettable/make_cover.py` and
-  `clipforge/manwha/build/unforgettable/thumbnails/` are manwha covers
-  (dark anime art, red/yellow slanted text, vertical 1080x1920 Shorts covers,
-  panel collages). None of that is in these 10.
-- No other thumbnail generator existed for stickcomp before this.
+Build script + base art (not in git):
+`/home/okcasa55/thumbnails/whatif_4hours/make_thumb_v2.py` and
+`/home/okcasa55/thumbnails/whatif_4hours/art_v2/v2_02.jpg`
 
 ---
 
