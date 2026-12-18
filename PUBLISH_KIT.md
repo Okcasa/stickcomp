@@ -71,19 +71,20 @@ Grab a blanket, dim the lights, and drift off. 🌙
 
 ⏱️ CHAPTERS
 0:00 What If You Became the Villain Humanity DESERVED? — Niko & Miko
-20:52 What If Every Hit Made You Stronger? — Kokishin
+20:51 What If Every Hit Made You Stronger? — Kokishin
 36:21 What IF You Found a Settings Menu for Your Body — Kokishin
 50:06 What If You Went Back in Time to Finally Stand Up to Your Father — Kokishin
 1:09:13 What If You Were Born With a Billionaire's Brain? — IFNation
 1:27:22 What If You Trained Beyond Human Limits and Became a God? — Reality Glitch
 1:47:59 What If a God Pretends to Be a Human? — Reality Glitch
 2:09:41 What If You Trained with 0 Vision for 10 Years? — QExplainsStuff
-2:26:15 What If You Were Born With INFINITE IQ in a STRICT FAMILY? — WHATIFLAB
+2:26:14 What If You Were Born With INFINITE IQ in a STRICT FAMILY? — WHATIFLAB
 2:37:02 What If You Could Alter Reality? — IFOLOGY
 3:02:45 What If You Could Shapeshift? — IFOLOGY
 3:24:50 What If You Could Stop Time? — IFOLOGY
 3:35:00 What If You Grew Up in 100x Gravity? — Miko
-3:53:53 [Story 14 title — add] — Miko
+3:53:53 What If You Simulated 100 YEARS of Training in 1 Day? — Miko
+4:08:55 Ending & Credits
 
 🎬 ALL STORIES & ORIGINAL CREATORS (go show them love!)
 • Niko — @NikoIf
@@ -130,8 +131,8 @@ Grab a blanket, dim the lights, and drift off. 🌙
     https://www.youtube.com/watch?v=YznR5NmI3bc
 13. What If You Grew Up in 100x Gravity? — Miko
     https://www.youtube.com/watch?v=JjM6StimdM4
-14. [Story 14 title — add] — Miko
-    [add source link]
+14. What If You Simulated 100 YEARS of Training in 1 Day? — Miko
+    https://www.youtube.com/watch?v=P9yzb1hOcPo
 
 ❤️ All credit for these stories goes to the original creators above.
 If you own one of these stories and want it changed or removed, contact me
@@ -151,16 +152,18 @@ These times are checked against the final file (`What-If-Money-Stories-Compilati
 - The video has about 0.75 s crossfades between stories. Each chapter time
   marks the start of the crossfade into that story; the new story is fully
   on screen within 1 s of each time.
-- Story 14 in the final file is about 15:02 long, not 35:27 like the old
-  source list. It fades out at about 4:08:55 into a 13 s custom ending
-  screen (logos, names, handles). The old "Thanks for watching!" card was
-  replaced.
+- Every chapter time was checked frame by frame against the final v3 file.
+  Each story chapter starts at the start of the crossfade or fade-in into
+  that story (within 0.2 s). Story 1's time is fixed at 0:00 for YouTube.
+- Story 14 in the final file runs from 3:53:53 to 4:08:54 (about 15:02 long),
+  not 35:27 like the old source list. The custom ending screen (logos, names,
+  handles) starts at about 4:08:54.5, and the last chapter marks it at
+  4:08:55. The ending chapter lasts 12.5 s to the end of the video.
 - YouTube only shows chapters if the first one starts at 0:00 and each
-  chapter is at least 10 s.
+  chapter is at least 10 s. The "Ending & Credits" chapter is 12.5 s, so it
+  passes the 10 s rule.
 
 ### Things to fill before upload
-- [ ] Story 14 title (from the original download / Miko's channel)
-- [ ] Story 14 source link
 - [ ] Add "Used with permission" ONLY if you have written permission from each creator
 
 ---
@@ -196,7 +199,7 @@ in the description. Go show them love! 🌙
 - [ ] Story 1 shows both Niko and Miko
 - [ ] All 14 source links work
 - [ ] No cut-off audio, logos readable, crossfades smooth
-- [ ] Chapter times fit the final file (4:09:08 total, last chapter at 3:53:53)
+- [ ] Chapter times fit the final file (4:09:08 total, last chapter at 4:08:55 "Ending & Credits")
 - [ ] Intro fades cleanly into story 1, and story 14 fades cleanly into the ending screen
 - [ ] Check copyright claims in YouTube Studio after upload (Content ID)
 - [ ] Check Studio for "Limited ads" / "Reused content" after processing

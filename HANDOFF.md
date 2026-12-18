@@ -21,8 +21,9 @@ One long-form YouTube compilation video:
 
 ## Current state
 
-- `PUBLISH_KIT.md` is updated for v3: title, description, chapters all +7 s,
-  creator credits/links, thumbnail info, upload checklist.
+- `PUBLISH_KIT.md` is updated for v3: title, description, chapters checked
+  frame by frame against v3, creator credits/links, thumbnail info, upload
+  checklist.
 - `thumbnails/out/intro_preview.mp4` — 7.0 s intro (210 frames).
 - `thumbnails/out/ending_preview.mp4` — 13.0 s ending (390 frames).
 - `thumbnails/out/thumb_03_stick_stories_moon.jpg` — 1280x720 thumbnail.
@@ -328,8 +329,15 @@ ffprobe -v error -count_frames -select_streams v:0 \
 - Every later chapter in `PUBLISH_KIT.md` is 7 s later than in v2 because of
   the 7 s intro. Story 1 stays at `0:00` so YouTube shows chapters.
 - Do not add a separate "Intro" chapter: YouTube needs each chapter ≥ 10 s.
-- v3 chapter times: 0:00, 20:52, 36:21, 50:06, 1:09:13, 1:27:22, 1:47:59,
-  2:09:41, 2:26:15, 2:37:02, 3:02:45, 3:24:50, 3:35:00, 3:53:53.
+- v3 chapter times, checked frame by frame against the final file (each marks
+  the start of the crossfade/fade-in into that story): 0:00, 20:51, 36:21,
+  50:06, 1:09:13, 1:27:22, 1:47:59, 2:09:41, 2:26:14, 2:37:02, 3:02:45,
+  3:24:50, 3:35:00, 3:53:53, 4:08:55 (Ending & Credits).
+- Story 2's old time (20:52) and story 9's old time (2:26:15) were 1 s late;
+  fixed to 20:51 and 2:26:14 after checking frames. The ending chapter is
+  12.5 s long, over YouTube's 10 s minimum.
+- Story 14: `What If You Simulated 100 YEARS of Training in 1 Day?` by Miko,
+  `https://www.youtube.com/watch?v=P9yzb1hOcPo`.
 
 ---
 
@@ -370,7 +378,7 @@ ffprobe -v error -count_frames -select_streams v:0 \
 | 11 | What If You Could Shapeshift? | 22:06 | IFOLOGY | @IFOLOGYFILMS | `IFOLOGYFILMS.jpg` |
 | 12 | What If You Could Stop Time? | 10:10 | IFOLOGY | @IFOLOGYFILMS | `IFOLOGYFILMS.jpg` |
 | 13 | gravity (earlier download) | 18:54 | Miko | @MikoIf | `MikoIf.jpg` |
-| 14 | time (earlier download) | 35:27 source; ~15:02 in v3 | Miko | @MikoIf | `MikoIf.jpg` |
+| 14 | What If You Simulated 100 YEARS of Training in 1 Day? (file `time.mp4`) | 35:27 source; ~15:02 in v3 | Miko | @MikoIf | `MikoIf.jpg` |
 
 Source video files (in `/mnt/shared/MyFiles/Downloads/` on the Linux laptop)
 use the same names as before, e.g.
@@ -388,9 +396,8 @@ into `thumbnails/logos/`; gitignored).
 ## Publish and upload
 
 Use `PUBLISH_KIT.md` for the final title, description, chapter times, all
-creator credits/links, thumbnail path and the upload checklist. Still to fill:
-- [ ] Story 14 title (`[Story 14 title — add]`)
-- [ ] Story 14 source link (`[add source link]`)
+creator credits/links, thumbnail path and the upload checklist. Story 14
+title and source link are now in `PUBLISH_KIT.md`.
 
 ## Disk notes
 
@@ -407,14 +414,13 @@ creator credits/links, thumbnail path and the upload checklist. Still to fill:
 - [x] Ending built (13 s, creator grid, replaces old card)
 - [x] v3 joined and checked (448,425 frames, 4:09:07.52, fades, audio, no old card)
 - [x] `PUBLISH_KIT.md` and `README.md` updated for v3
-- [ ] Story 14 title and source link added
+- [x] Story 14 title and source link added
 - [ ] Owner reviews background choice / final file
 - [ ] Written permission from all 8 channels
 - [ ] Uploaded (unlisted first, check processing, chapters, copyright, ads)
 
 ## Open questions / notes
 
-- Story 14 exact title and source link are still unknown.
 - `NOTES.md` holds the early plan (old 4:29:23 length); `PUBLISH_KIT.md` and
   this file are the current truth.
 - Background art is the only part of the intro/ending look that may change.
