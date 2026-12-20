@@ -1,5 +1,7 @@
 # Publish Kit — 4 Hours of "What If" Money Stories to Fall Asleep To
 
+**Status:** Posted — public on YouTube (December 2026).
+
 Everything needed to upload the compilation: title, description, chapters,
 creator credits with links, thumbnail list, and upload checklist.
 
@@ -180,13 +182,14 @@ in the description. Go show them love! 🌙
 
 ## 5. Upload settings
 
+- **Status:** Done — posted public on YouTube
 - **Title:** `4 Hours of "What If" Money Stories to Fall Asleep To`
 - **Thumbnail:** `/home/okcasa55/stickcomp/thumbnails/out/thumb_03_stick_stories_moon.jpg`
 - **Playlist:** new playlist, e.g. `What If Sleep Stories`
 - **Audience:** Not made for kids
 - **Category:** Entertainment (or Film & Animation)
 - **Language:** English
-- **Visibility:** Unlisted first, review, then Public (or Scheduled)
+- **Visibility:** Posted public (after unlisted review)
 - **Comments:** On (hold for review if you expect spam)
 - **Licence:** Standard YouTube licence
 - **Monetization:** turn on only if your channel is in YPP; expect a possible
@@ -201,6 +204,8 @@ in the description. Go show them love! 🌙
 - [ ] No cut-off audio, logos readable, crossfades smooth
 - [ ] Chapter times fit the final file (4:09:08 total, last chapter at 4:08:55 "Ending & Credits")
 - [ ] Intro fades cleanly into story 1, and story 14 fades cleanly into the ending screen
-- [ ] Check copyright claims in YouTube Studio after upload (Content ID)
+- [x] Check copyright claims in YouTube Studio after upload (Content ID)
+  - Claim: "Drifting Emotions" — Copyright, Melody or lyrics. No impact on
+    video reach, no impact on channel, not a strike. Left as is.
 - [ ] Check Studio for "Limited ads" / "Reused content" after processing
 - [ ] Reply to creator comments if any ask for changes/removal

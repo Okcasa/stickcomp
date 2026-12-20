@@ -1,9 +1,14 @@
 # HANDOFF — stickcomp (read this first)
 
-Status: **v3 is built and checked locally.** It has a 7 s intro, all 14
-stories, and a 13 s custom ending (credits screen). The old "Thanks for
-watching!" card is removed. Ready for review, then upload.
-Still open: story 14 title and source link, written permission from creators.
+Status: **v3 is built, checked, and posted publicly on YouTube** (December
+2026). It has a 7 s intro, all 14 stories, and a 13 s custom ending (credits
+screen). The old "Thanks for watching!" card is removed. Story 14 title and
+source link are filled in.
+Still open: written permission from creators.
+
+**New batch:** `SOURCE_VIDEOS.md` is the main list of 13 new source video
+links to download on the other laptop (12 unique videos; see the note there).
+Read it first for the links, youtube-dl steps and the logos still needed.
 
 ## What this job is
 
@@ -21,9 +26,9 @@ One long-form YouTube compilation video:
 
 ## Current state
 
-- `PUBLISH_KIT.md` is updated for v3: title, description, chapters checked
-  frame by frame against v3, creator credits/links, thumbnail info, upload
-  checklist.
+- `PUBLISH_KIT_What-If-Money-Stories.md` is updated for v3 and marked
+  posted: title, description, chapters checked frame by frame against v3,
+  creator credits/links, thumbnail info, upload checklist.
 - `thumbnails/out/intro_preview.mp4` — 7.0 s intro (210 frames).
 - `thumbnails/out/ending_preview.mp4` — 13.0 s ending (390 frames).
 - `thumbnails/out/thumb_03_stick_stories_moon.jpg` — 1280x720 thumbnail.
@@ -326,7 +331,7 @@ ffprobe -v error -count_frames -select_streams v:0 \
 
 ### Step 4 — Update docs after any change
 
-- Every later chapter in `PUBLISH_KIT.md` is 7 s later than in v2 because of
+- Every later chapter in `PUBLISH_KIT_What-If-Money-Stories.md` is 7 s later than in v2 because of
   the 7 s intro. Story 1 stays at `0:00` so YouTube shows chapters.
 - Do not add a separate "Intro" chapter: YouTube needs each chapter ≥ 10 s.
 - v3 chapter times, checked frame by frame against the final file (each marks
@@ -395,9 +400,18 @@ into `thumbnails/logos/`; gitignored).
 
 ## Publish and upload
 
-Use `PUBLISH_KIT.md` for the final title, description, chapter times, all
-creator credits/links, thumbnail path and the upload checklist. Story 14
-title and source link are now in `PUBLISH_KIT.md`.
+Status: **posted public on YouTube** (December 2026). The upload used
+`PUBLISH_KIT_What-If-Money-Stories.md`: title, description, chapter times,
+all creator credits/links, thumbnail path and the upload checklist.
+
+- Content ID showed one claim: "Drifting Emotions" (copyright, melody or
+  lyrics). It has no impact on video reach and no impact on channel. It is
+  not a strike. The claim was left as is.
+- Written permission from all 8 channels: still open.
+- Publish kit naming rule: one file per upload, named
+  `PUBLISH_KIT_<Video-Name>.md` (for example
+  `PUBLISH_KIT_What-If-Money-Stories.md`). Do not use the generic
+  `PUBLISH_KIT.md` name again.
 
 ## Disk notes
 
@@ -413,14 +427,15 @@ title and source link are now in `PUBLISH_KIT.md`.
 - [x] Intro built (7 s, logos only, smooth fades)
 - [x] Ending built (13 s, creator grid, replaces old card)
 - [x] v3 joined and checked (448,425 frames, 4:09:07.52, fades, audio, no old card)
-- [x] `PUBLISH_KIT.md` and `README.md` updated for v3
+- [x] `PUBLISH_KIT_What-If-Money-Stories.md` and `README.md` updated for v3
 - [x] Story 14 title and source link added
-- [ ] Owner reviews background choice / final file
+- [x] Owner approved background and final file (posted)
 - [ ] Written permission from all 8 channels
-- [ ] Uploaded (unlisted first, check processing, chapters, copyright, ads)
+- [x] Uploaded public on YouTube (Content ID checked: one claim from
+      "Drifting Emotions", no impact, left as is)
 
 ## Open questions / notes
 
-- `NOTES.md` holds the early plan (old 4:29:23 length); `PUBLISH_KIT.md` and
-  this file are the current truth.
+- `NOTES.md` holds the early plan (old 4:29:23 length);
+  `PUBLISH_KIT_What-If-Money-Stories.md` and this file are the current truth.
 - Background art is the only part of the intro/ending look that may change.
